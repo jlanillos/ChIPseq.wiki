@@ -7,6 +7,7 @@ Colorectal Cancer: CRC [(link)](https://en.wikipedia.org/wiki/Colorectal_cancer)
 
 **Indexing reference genome and data alignment**
 
+Ref Genome: [(link)](https://www.ncbi.nlm.nih.gov/grc/human)
 Bowtie2 [(link)](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 Bwa [(link)](http://bio-bwa.sourceforge.net/bwa.shtml)
 BED format [(link)](http://genome.ucsc.edu/FAQ/FAQformat#format1)
