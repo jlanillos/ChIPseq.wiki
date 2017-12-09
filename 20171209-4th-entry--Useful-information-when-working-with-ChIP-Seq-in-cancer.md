@@ -1,0 +1,25 @@
+Before going on with the alignment and peak finder, very useful sources related to this specific project:
+
+**Useful acronyms**
+
+Estrogen Receptor Gene: ESR1 (a.k.a NR3A1) [(link)](https://en.wikipedia.org/wiki/Estrogen_receptor_alpha)
+Colorectal Cancer: CRC [(link)](https://en.wikipedia.org/wiki/Colorectal_cancer)
+
+**Indexing reference genome and data alignment**
+
+Bowtie2 [(link)](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
+Bwa [(link)](http://bio-bwa.sourceforge.net/bwa.shtml)
+BED format [(link)](http://genome.ucsc.edu/FAQ/FAQformat#format1)
+
+
+**Peak calling**
+
+MACS2 [(link)](https://pypi.python.org/pypi/MACS2)
+QuEST [(link)](http://www.nature.com.proxy.kib.ki.se/articles/nmeth.1246#supplementary-information)
+
+**Cistrome project**
+
+[(Cistrome Cancer Link)](http://cistrome.org/CistromeCancer/)
+_It does not have info about ESR1 gene and CRC_
+[(link)](http://cistrome.org/CistromeCancer/CancerTarget/#)
+[(Cistrome Project main website)](http://cistrome.org/ap/root)
