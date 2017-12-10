@@ -16,4 +16,10 @@ Bowtie2 can build indexing files and then alignment:
 `# Bowtie2 alignment:`
 `bowtie2 -x <.bt2 files location> -U <input FASTA to align> -S <output SAM file>`
 
+Now, I am considering to use **PicardsTools** and *Mark/Remove Duplicate**:
 
+
+[PicardTools](http://broadinstitute.github.io/picard/command-line-overview.html#MarkDuplicates)
+Note: read carefully the input BAM file specifications
+
+`java -jar picard.jar MarkDuplicates I=input.bam O=marked_duplicates.bam M=marked_dup_metrics.txt`
