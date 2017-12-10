@@ -36,3 +36,11 @@ _"The main purpose of removing duplicates is to mitigate the effects of PCR ampl
 Note: read carefully the input BAM file specifications
 
 `java -jar picard.jar MarkDuplicates I=input.bam O=marked_duplicates.bam M=marked_dup_metrics.txt`
+
+
+** Accomplished:**
+
+- Indexing of the reference using bowtie2
+- Control sample: aligned
+- Sample 1 and 2: running alignment
+- Constructing bash scripts to run a whole pipeline
