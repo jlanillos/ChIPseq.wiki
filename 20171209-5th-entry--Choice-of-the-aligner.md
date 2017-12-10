@@ -38,7 +38,7 @@ Note: read carefully the input BAM file specifications
 `java -jar picard.jar MarkDuplicates I=input.bam O=marked_duplicates.bam M=marked_dup_metrics.txt`
 
 
-** Accomplished:**
+**Accomplished:**
 
 - Indexing of the reference using bowtie2
 - Control sample: aligned
