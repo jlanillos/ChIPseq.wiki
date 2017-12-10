@@ -18,7 +18,7 @@ bowtie2 takes a Bowtie 2 index and a set of sequencing read files and outputs a 
 RUN:
 
 `__bowtie2 [options]* -x <bt2-idx> {-1 <m1> -2 <m2> | **-U <r>** | --interleaved <i>} [-S <sam>]__`
-I think I should choose -U <r> because we have un paired reads.
+I think I should choose -U <r> because we have unpaired reads.
 
 Tutorial:
 
