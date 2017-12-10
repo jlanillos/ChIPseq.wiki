@@ -21,6 +21,7 @@ QuEST [(link)](http://www.nature.com.proxy.kib.ki.se/articles/nmeth.1246#supplem
 **Cistrome project**
 
 [(Cistrome Cancer Link)](http://cistrome.org/CistromeCancer/)
+**IMPORTANT (as we claim, there is no much info about ERalpha and beta related to CRC in literature)**
 _It does not have info about ESR1 gene and CRC_
 [(link)](http://cistrome.org/CistromeCancer/CancerTarget/#)
 [(Cistrome Project main website)](http://cistrome.org/ap/root)
