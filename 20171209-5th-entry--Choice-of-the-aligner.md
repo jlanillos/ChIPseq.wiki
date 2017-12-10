@@ -1,3 +1,5 @@
+Today, I worked on alignment using **Bowtie2**
+
 Downloaded Reference genome GRCh89, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/)
 
 My two big choices for indexing of the reference genome and data alignment are:
