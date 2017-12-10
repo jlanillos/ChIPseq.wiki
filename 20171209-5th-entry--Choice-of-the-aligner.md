@@ -10,10 +10,10 @@ For this aligner, I downloaded the latest ref genome (GRCH38) from the Reg Genom
 
 Bowtie2 can build indexing files and then alignment:
 
-# Bowtie2 indexing:
-bowtie2-build <reference genome.fa/fasta/fq> <name for the .bt2 output files>
+`# Bowtie2 indexing:`
+`bowtie2-build <reference genome.fa/fasta/fq> <name for the .bt2 output files>`
 
-# Bowtie2 alignment:
-bowtie2 -x <.bt2 files location> -U <input FASTA to align> -S <output SAM file>
+`# Bowtie2 alignment:`
+`bowtie2 -x <.bt2 files location> -U <input FASTA to align> -S <output SAM file>`
 
 
