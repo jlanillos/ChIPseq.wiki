@@ -1,15 +1,19 @@
-Reference genome GRCh89 available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/)
+Downloaded Reference genome GRCh89, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/)
 
 My two big choices for indexing of the reference genome and data alignment are:
 
-- BWA
-
-
-Also, I performed conversion of the output .sai, .bam files into sam files, using samtools.
-The three fasta files (control, sample 1 and sample 2) are aligned using BWA.
+- BWA (pending)
 
 - Bowtie 2
 
-For this aligner, I downloaded the latest ref genome (GRCH38_r90) from the Reg Genome Browser website.
-jobID: 1696900 (still running)
+For this aligner, I downloaded the latest ref genome (GRCH38) from the Reg Genome Browser website.
+
+Bowtie2 can build indexing files and then alignment:
+
+# Bowtie2 indexing:
+bowtie2-build <reference genome.fa/fasta/fq> <name for the .bt2 output files>
+
+# Bowtie2 alignment:
+bowtie2 -x <.bt2 files location> -U <input FASTA to align> -S <output SAM file>
+
 
