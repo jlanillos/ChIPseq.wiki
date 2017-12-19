@@ -8,7 +8,7 @@ After a group meeting on Friday 15th of December, we have found several issues r
 
 - Solution for the contaminated:
 
-`trim_galore -a ${adapter2}  -q 20 --stringency 5 --length 20 -o ${output} ${input}´
+`trim_galore -a ${adapter2}  -q 20 --stringency 5 --length 20 -o ${output} ${input}`
 
 
 
