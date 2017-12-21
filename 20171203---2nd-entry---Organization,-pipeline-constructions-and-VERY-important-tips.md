@@ -4,6 +4,9 @@
 - X Mb per fastq file. Analysis of 3 files (2 exp replicates + 1 control)
 - New names for easier readability: control, sample1, sample2 (Find the actual names in SampleID.txt)
 
+**Reference Genome**
+Source: [GRCh38.p11](https://www.ncbi.nlm.nih.gov/genome?LinkName=assembly_genome&from_uid=1132361)
+
 **Data trimming and quality check**
 
 - Trim Galore! I ran TrimGalore to trim the data. For HT sequencing data, quality control on the data is always recommended: poor qualities (affect mapping), avoid incorrect methylation calls, adapter contamination.
