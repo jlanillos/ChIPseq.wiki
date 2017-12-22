@@ -16,12 +16,7 @@ Homer has hg17, hg18 and hg19 available. As for our project, we are using the re
 
 `perl loadGenome.pl -name name_organism -org organism -fasta organism.fa -gff3 organism.gtf`
 
-`Annotation	Number of peaks	Total size (bp)	Log2 Enrichment`
-`TTS	1187960.0	385937377	0.952`
-`Exon	206407.0	103782181	0.321`
-`Intergenic	0.0	2664392994	-22.412`
-`Promoter	4187937.0	353117156	2.897`
-
+![](https://drive.google.com/open?id=19oecgl6oEaHwHOxvlLgb4RDccxD1sjvD)
 
 `perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
 
