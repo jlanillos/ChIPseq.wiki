@@ -1,4 +1,4 @@
-Among the various peak finders (PyPeaks, Peak Finder, MACS2, QuEST, E-Range, PeakSeq, SISSRS...), one of the msot popular ones is MACS2, also available in UPPMAX.
+Among the various peak finders (PyPeaks, Peak Finder, MACS2, QuEST, E-Range, PeakSeq, SISSRS...), one of the most popular ones is MACS2, also available in UPPMAX.
 
 Apply MACS2 over the sample BED files (sample1.bed and sample2.bed) including the control file (control.bed) after the alignment (it also accepts BAM files):
 
@@ -9,6 +9,6 @@ _Kept by default: [--keep-dup KEEPDUPLICATES][--buffer-size BUFFER_SIZE][-B] [--
 
 OUTPUT= bed files with the information of the peaks found (useful for annotations later), xls with each estimated peaks and the FDR.
 
-What´s next?
+*NOTE: Removing redundant reads.* 
 
-Time to use a software to annotate the peaks found. 
+_"Overamplification of ChIP-DNA by PCR may cause the same original DNA fragment to be sequenced repeatedly, especially at a high sequencing depth...removing these redundant reads can yield more reliable peak calls for downstream analysis...MACS removes redundant reads based on a user-specified parameter without changing the input files containing the mapped ChIP-seq reads and control reads...By default, MACS retains no more than one read per genomic location..."_ Nature Protocols 7, 1728–1740 (2012) doi:10.1038/nprot.2012.101
