@@ -12,3 +12,9 @@ OUTPUT= bed files with the information of the peaks found (useful for annotation
 *NOTE: Removing redundant reads.* 
 
 _"Overamplification of ChIP-DNA by PCR may cause the same original DNA fragment to be sequenced repeatedly, especially at a high sequencing depth...removing these redundant reads can yield more reliable peak calls for downstream analysis...MACS removes redundant reads based on a user-specified parameter without changing the input files containing the mapped ChIP-seq reads and control reads...By default, MACS retains no more than one read per genomic location..."_ Nature Protocols 7, 1728–1740 (2012) doi:10.1038/nprot.2012.101
+
+
+*NOTE*:
+
+Also tried samtools merge with the two input BAM files for MACS in order to run both of them together at once. 
+Also changed the maximum FDR allowed: macs ... -q 0.01 (default is 0.05)
