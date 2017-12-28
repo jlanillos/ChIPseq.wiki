@@ -28,4 +28,4 @@ Promoter . 4187937.0 . 353117156 . 2.897
 
 
 `perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
-
+`perl annotatePeaks.pl file.bed humanGRCH38p11 > output.txt`
