@@ -3,6 +3,7 @@
 **Data** 
 - X Mb per fastq file. Analysis of 3 files (2 exp replicates + 1 control)
 - New names for easier readability: control, sample1, sample2 (Find the actual names in SampleID.txt)
+- hg19 and GRCh37 are the same: [https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.13/](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.13/)
 
 **Reference Genome**
 Source: [GRCh38.p11](https://www.ncbi.nlm.nih.gov/genome?LinkName=assembly_genome&from_uid=1132361)
