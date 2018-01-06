@@ -1,4 +1,4 @@
-    Today, I worked on the **data and project organization**, **data trimming** and **QC** and looking for info about **mapping and ChIP-seq analysis pipelines**:
+This entry includes **data and project organization**, **data trimming** and **QC** and looking for info about **mapping and ChIP-seq analysis pipelines**:
 
 **Data** 
 - X Mb per fastq file. Analysis of 3 files (2 exp replicates + 1 control)
