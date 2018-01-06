@@ -29,3 +29,13 @@ Promoter . 4187937.0 . 353117156 . 2.897
 
 `perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
 `perl annotatePeaks.pl file.bed humanGRCH38p11 > output.txt`
+
+
+MOTIF FINDING:
+
+- Set the output BED file from MACS2 into the correct format. You can do it in the terminal line or in an Excel file: [Acceptable formats for HOMER](http://homer.ucsd.edu/homer/ngs/peakMotifs.html)
+
+
+`findMotifsGenome.pl peaks.txt hg18r OutputDirectory -opt motif1.motif -len 30`
+
+
