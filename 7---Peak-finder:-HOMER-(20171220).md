@@ -38,4 +38,4 @@ MOTIF FINDING:
 
 `findMotifsGenome.pl peaks.txt hg18r OutputDirectory -opt motif1.motif -len 30`
 
-
+`perl findMotifsGenome.pl /Users/.../chipseqproj/MACS2/600peaks_merged.txt hg18 600RUN/ -size 200 -mask`
