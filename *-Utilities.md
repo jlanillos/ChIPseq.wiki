@@ -5,3 +5,7 @@ Flip columns in a tab delimited file with awk:
 Add "chr" to the first (or other column):
 
 `awk '{print "chr"$0}' file.in > file.out`
+
+Print specific columns: 
+
+`awk '{print $1,$2,$3,$4,$5,$7}' file`
