@@ -9,3 +9,7 @@ Add "chr" to the first (or other column):
 Print specific columns: 
 
 `awk '{print $1,$2,$3,$4,$5,$7}' file`
+
+Print a new column the "+" strand direction:
+
+`awk '{print $0, "\t+"}' sample1_xls_input_GREAT.bed > tt`
