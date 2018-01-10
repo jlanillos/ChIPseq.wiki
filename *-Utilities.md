@@ -17,3 +17,4 @@ Print a new column the "+" strand direction:
 Delete lines in file A present in file B (to preparet GREAT non-matching lines):
 
 `grep -Fvxf B.file A.file > out.file`
+(Python script created to clean the error message from GREAT, extract the error regions and create file B containing the lines to delete)
