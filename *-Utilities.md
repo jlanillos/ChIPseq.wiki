@@ -13,3 +13,7 @@ Print specific columns:
 Print a new column the "+" strand direction:
 
 `awk '{print $0, "\t+"}' sample1_xls_input_GREAT.bed > tt`
+
+Delete lines in file A present in file B (to preparet GREAT non-matching lines):
+
+`grep -Fvxf B.file A.file > out.file`
