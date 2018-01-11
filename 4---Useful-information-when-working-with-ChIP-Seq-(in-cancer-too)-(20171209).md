@@ -3,7 +3,8 @@ Before going on with the alignment and peak finder, very useful sources related 
 **Useful acronyms**
 
 Estrogen Receptor Gene: ESR1 (a.k.a NR3A1) [(link)](https://en.wikipedia.org/wiki/Estrogen_receptor_alpha)
-Colorectal Cancer: CRC [(link)](https://en.wikipedia.org/wiki/Colorectal_cancer)
+Colorectal Cancer: CRC [(link)](https://en.wikipedia.org/wiki/Colorectal_cancer)'
+CISTROME: [http://cistrome.dfci.harvard.edu/NR_Cistrome/Cistrome.html](http://cistrome.dfci.harvard.edu/NR_Cistrome/Cistrome.html)
 
 **Indexing reference genome and data alignment**
 
