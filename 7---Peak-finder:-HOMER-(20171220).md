@@ -1,5 +1,5 @@
 
-INSTALL HOMER, follow:
+**INSTALL HOMER**
 
 [http://homer.ucsd.edu/homer/introduction/install.html](http://homer.ucsd.edu/homer/introduction/install.html)
 [http://homer.ucsd.edu/homer/introduction/install.html#anaconda](http://homer.ucsd.edu/homer/introduction/install.html#anaconda) (I use conda)
@@ -8,6 +8,8 @@ INSTALL HOMER, follow:
 
 
 _conda install wget samtools r-essentials bioconductor-deseq2 bioconductor-edger_
+
+**REFERENCE GENOME**
 
 Homer has many genomes (hg17, hg18, hg38 hg19...) available. As for our project, we are using the reference genome GRCh38.p11, before running the main script, load the genome (make sure that the bin folder with the scripts are included in the PATH):
 
