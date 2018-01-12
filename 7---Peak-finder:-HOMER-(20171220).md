@@ -9,7 +9,8 @@ INSTALL HOMER, follow:
 
 _conda install wget samtools r-essentials bioconductor-deseq2 bioconductor-edger_
 
-Homer has hg17, hg18 and hg19 available. As for our project, we are using the reference genome GRCh38.p11, before running the main script, load the genome (make sure that the bin folder with the scripts are included in the PATH):
+Homer has many genomes (hg17, hg18, hg38 hg19...) available. As for our project, we are using the reference genome GRCh38.p11, before running the main script, load the genome (make sure that the bin folder with the scripts are included in the PATH):
+
 `export PATH=$PATH:/Users/javierlanillos/Desktop/HOMER/bin`
 `export PATH=/Users/javierlanillos/Desktop/HOMER/bin:$PATH`
 
@@ -28,6 +29,7 @@ Promoter . 4187937.0 . 353117156 . 2.897
 
 
 `perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
+
 `perl annotatePeaks.pl file.bed humanGRCH38p11 > output.txt`
 
 
