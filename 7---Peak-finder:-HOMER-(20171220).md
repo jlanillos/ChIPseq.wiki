@@ -22,6 +22,8 @@ Homer has many genomes (hg17, hg18, hg38 hg19...) available. As for our project,
 
 We want to do two things. On the one hand, annotate the genomic regions that our peaks correspond to. On the other hand, find motifs that could be related to the specific transcription factor (ERB).
 
+**IMPORTANT** Make sure that the BED file of HOMER format input file is correct, double checking that it is TAB delimited. Otherwise, you will get an error saying that 0 peaks are found and there will be no results in the output file.
+
 **PEAK ANNOTATION**
 
 `perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
