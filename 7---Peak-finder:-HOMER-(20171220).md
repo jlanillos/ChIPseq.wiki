@@ -47,8 +47,13 @@ We want to do two things. On the one hand, annotate the genomic regions that our
 OUTPUT:
 
 -homerMotifs.motifs<#> : these are the output files from the de novo motif finding, separated by motif length, and represent separate runs of the algorithm.
+
 -homerMotifs.all.motifs : Simply the concatenated file composed of all the homerMotifs.motifs<#> files.
+
 -motifFindingParameters.txt : command used to execute findMotifsGenome.pl
+
 -knownResults.txt : text file containing statistics about known motif enrichment (open in EXCEL).
+
 -seq.autonorm.tsv : autonormalization statistics for lower-order oligo normalization.
+
 -homerResults.html : formatted output of de novo motif finding.
