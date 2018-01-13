@@ -24,6 +24,9 @@ We want to do two things. On the one hand, annotate the genomic regions that our
 
 **IMPORTANT** Make sure that the BED file of HOMER format input file is correct, double checking that it is TAB delimited. Otherwise, you will get an error saying that 0 peaks are found and there will be no results in the output file.
 
+**IMPORTANT** Do: 
+
+
 **PEAK ANNOTATION**
 
 `perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
@@ -35,7 +38,17 @@ We want to do two things. On the one hand, annotate the genomic regions that our
 
 - Set the output BED file from MACS2 into the correct format. You can do it in the terminal line or in an Excel file: [Acceptable formats for HOMER](http://homer.ucsd.edu/homer/ngs/peakMotifs.html)
 
+`export PATH=$PATH:/path/to/homer/scripts/bin`
 
-`perl findMotifsGenome.pl peaks.txt hg18r OutputDirectory -opt motif1.motif -len 30`
+`cd /path/to/homer/scripts/bin`
 
-`perl findMotifsGenome.pl /Users/.../chipseqproj/MACS2/600peaks_merged.txt hg18 600RUN/ -size 200 -mask`
+`perl findMotifsGenome.pl /Users/.../path/to/peaks_HOMER.txt hg38 OutDir/`
+
+OUTPUT:
+
+-homerMotifs.motifs<#> : these are the output files from the de novo motif finding, separated by motif length, and represent separate runs of the algorithm.
+-homerMotifs.all.motifs : Simply the concatenated file composed of all the homerMotifs.motifs<#> files.
+-motifFindingParameters.txt : command used to execute findMotifsGenome.pl
+-knownResults.txt : text file containing statistics about known motif enrichment (open in EXCEL).
+-seq.autonorm.tsv : autonormalization statistics for lower-order oligo normalization.
+-homerResults.html : formatted output of de novo motif finding.
