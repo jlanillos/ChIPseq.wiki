@@ -22,3 +22,7 @@ Delete lines in file A present in file B (to preparet GREAT non-matching lines):
 Eliminate first line of a file:
 
 `sed 1d file.txt > file.txt`
+
+Add an extra column with a +:
+
+`sed -i "s/$/\t+/"`
