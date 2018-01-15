@@ -23,6 +23,11 @@ BED format [(link)](http://genome.ucsc.edu/FAQ/FAQformat#format1)
 MACS2 [(link)](https://pypi.python.org/pypi/MACS2)
 QuEST [(link)](http://www.nature.com.proxy.kib.ki.se/articles/nmeth.1246#supplementary-information)
 
+**Motifs finding and Peak Annotation**
+
+HOMER [(link)](http://homer.ucsd.edu/homer/)
+EXTREME [(link)](https://github.com/uci-cbcl/EXTREME)
+
 **Cistrome project**
 
 [(Cistrome Cancer Link)](http://cistrome.org/CistromeCancer/)
