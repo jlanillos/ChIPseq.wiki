@@ -1,3 +1,5 @@
+HOMER is a very useful set of tools written in Perl that mainly can be used as peak finder as MACS2, it can annotate genomic elements related to the peaks found and discover known and de novo motifs. In this project, we will mainly use the annotation and motifs finding tools.
+
 
 **INSTALL HOMER**
 
