@@ -1,14 +1,12 @@
 Today, I worked on alignment using **Bowtie2**
 
-Downloaded Reference genome GRCh89, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/)
+Downloaded Reference genome GRCh38, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/)
 
 My two big choices for indexing of the reference genome and data alignment are:
 
 - BWA (pending)
 
 - Bowtie 2
-
-For this aligner, I downloaded the latest ref genome (GRCH38) from the Reg Genome Browser website.
 
 Bowtie2 can build indexing files and then alignment:
 
