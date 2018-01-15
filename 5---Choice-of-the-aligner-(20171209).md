@@ -33,14 +33,6 @@ _28226691 reads; of these:_
 _**99.41% overall alignment rate**_
 
 
-Now, I am considering to use **PicardsTools** and *Mark/Remove Duplicate**:
-
-_"The main purpose of removing duplicates is to mitigate the effects of PCR amplification bias introduced during library construction"_
-[PicardTools](http://broadinstitute.github.io/picard/command-line-overview.html#MarkDuplicates)
-Note: read carefully the input BAM file specifications
-
-`java -jar picard.jar MarkDuplicates I=input.bam O=marked_duplicates.bam M=marked_dup_metrics.txt`
-
 **BWA (ask in class some errors)**
 
 Error: fail to produce .fai and .pac not found
