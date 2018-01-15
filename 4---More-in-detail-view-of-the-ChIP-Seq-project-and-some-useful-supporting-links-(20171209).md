@@ -31,7 +31,7 @@ EXTREME [(link)](https://github.com/uci-cbcl/EXTREME)
 **Cistrome project**
 
 [(Cistrome Cancer Link)](http://cistrome.org/CistromeCancer/)
-**IMPORTANT (as we claim, there is no much info about ERalpha and beta related to CRC in literature)**
+**IMPORTANT (there is no much info about ER beta binding sites and not much found about CRC and this receptor in the literature)**
 _It does not have info about ESR1 gene and CRC_
 [(link)](http://cistrome.org/CistromeCancer/CancerTarget/#)
 [(Cistrome Project main website)](http://cistrome.org/ap/root)
