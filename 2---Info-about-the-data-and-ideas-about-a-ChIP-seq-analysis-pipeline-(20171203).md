@@ -1,12 +1,11 @@
 This entry includes **data and project organization**, **data trimming** and **QC** and looking for info about **mapping and ChIP-seq analysis pipelines**:
 
 **Data** 
-- X Mb per fastq file. Analysis of 3 files (2 exp replicates + 1 control)
-- New names for easier readability: control, sample1, sample2 (Find the actual names in SampleID.txt)
-- hg19 and GRCh37 are the same: [https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.13/](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.13/)
+- Illumina Single-end sequencing ~40M reads per experiment (fastq file). During the whole project, I will work with 3 files: 2 replicates of ER-alpha (MCF7 cell line) + 1 control sample.
+- Renamed the sample file for easier readability: control, sample1, sample2 (Find the actual names in SampleID.txt)
 
 **Reference Genome**
-Source: [GRCh38.p11](https://www.ncbi.nlm.nih.gov/genome?LinkName=assembly_genome&from_uid=1132361)
+Download Source: [GRCh38.p11](https://www.ncbi.nlm.nih.gov/genome?LinkName=assembly_genome&from_uid=1132361)
 
 **Data trimming and quality check**
 
@@ -16,51 +15,51 @@ Link to installation:
 
 `wget "https://github.com/FelixKrueger/TrimGalore/archive/0.4.5.zip"`
 
-Installation (available at UPPMAX): `module add TrimGalore`
-Usage: (Read Doc for usage)
+(available at UPPMAX): `module add TrimGalore`
 
-- FastQC and check the report: 
-I checked the quality of the data by using FastQC, available at UPPMAX.
+- FastQC, and check the report: 
+I checked the quality of the data by using FastQC, available at UPPMAX. 
+
 Installation --> _https://www.bioinformatics.babraham.ac.uk/projects/fastqc/INSTALL.txt_
 Usage: ./fastqc file_location/file_name.fq. Output: html and .zip with report of the quality. (~1 min per file)
 Installation in UPPMAX: `module add FastQC`
 
-**Mapping software.**
 
-Bowtie and Bowtie2 (STAR? I do not think so) (explore next day)
+- MULTIQC: [http://multiqc.info/](http://multiqc.info/)
+Then, I created a report of all the samples analyzed by the team with multiQC.
+
 
 **Explore ChIP-seq data pipelines**
 
 A) Nice description of the basic steps to analyze ChIP-Seq data (this is a way):
 
+1. One, align your fastq reads to the genome (BWA and Bowtie2 were considered)
 
-1. Step One, align your fastq reads to the genome using bowtie2 with default parameters:
+Note: _"from Bowtie2 summary statistics...If alignment percentage is low (I'd say < 90% or 80%), something might be off with your data. This can be that your reads need adapter trimming --> check the quality of your Fastq file with FastQC: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/"_
 
-Note: _"from Bowtie2 summary statistics...If alignment percentage is low (I'd say < 90% or 80%), something might be off with your data. This can be that your reads need adapter trimming...one thing you can do is check the quality of your fastq file using a program called FastQC: http://www.bioinformatics.babraham.ac.uk/projects/fastqc/"_
+2. Two, filter your SAM file for nonuniquely aligned reads that have two or less mismatches:samtools
 
-2. Step Two, filter your SAM file for nonuniquely aligned reads that have two or less mismatches:samtools
-
-3. Step Three, convert your SAM file to a BAM file and sort it:
+3. Three, convert your SAM file to a BAM file and sort it:
 
 _"...it's a lot easier to work with these smaller binary BAM files than with the huge text SAM files."_
 
 SAM> Convert to BAM >sort the BAM (by chromosome)
 
-4. Step Four, remove potential PCR duplicates from your BAM file: samtools rmdup, PicardTools
+4. Four, remove potential PCR duplicates from your BAM file: samtools rmdup, PicardTools
 
 _"...multiple reads map to the same location in the genome, **keep only one**. This removes all potential PCR duplicates..."_
 
 We got the final BAM file  :)
 
-5. Step Five, index your BAM file: samtools index
+5. Five, index your BAM file, if necessary: samtools index
 
 "...to load your BAM file in IGV browser or UCSC browser..."
 
-6. Step Six: convert your BAM file into a BED file: bedtools bamtobed
+6. Six: convert your BAM file into a BED file if desired: bedtools bamtobed
 
 _"...BED files are simple text, tab-delimited files defining genomic coordinates. BED files are bigger files but can be easier to analyze and manipulate..."_
 
-7. Step Seven: call peaks with a peak finder: MACS2, QuEST, JAMM, HOMER...
+7. Step Seven: call peaks with a peak finder: **MACS2**, QuEST, JAMM, HOMER...
 
 Source:
 [https://github.com/mahmoudibrahim/JAMM/wiki/ChIP-Seq-Alignment-and-Processing-Pipeline](https://github.com/mahmoudibrahim/JAMM/wiki/ChIP-Seq-Alignment-and-Processing-Pipeline)
