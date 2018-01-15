@@ -1,3 +1,5 @@
+Here, I listed some commands that I have been using extensively during the whole project to modify easily the format of the files and make them compatible from one tool to another. For example, the peak file output from MACS2 must be modified accordingly to be accepted as input by HOMER.
+
 Flip columns in a tab delimited file with awk:
 
 `awk ' { t = $3; $3 = $4; $4 = t; print; } ' flipping2 > flipping3`
