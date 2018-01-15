@@ -24,14 +24,16 @@ We want to do two things. On the one hand, annotate the genomic regions that our
 
 **IMPORTANT** Make sure that the BED file of HOMER format input file is correct, double checking that it is TAB delimited. Otherwise, you will get an error saying that 0 peaks are found and there will be no results in the output file.
 
-**IMPORTANT** Do: 
-
 
 **PEAK ANNOTATION**
 
-`perl annotatePeaks.pl file.bed organism.fa -gff3 organism.gtf > output.txt`
+`export PATH=$PATH:/path/to/homer/scripts/bin`
 
-`perl annotatePeaks.pl file.bed humanGRCH38p11 > output.txt`
+`cd /path/to/homer/scripts/bin`
+
+`annotatePeaks.pl <peak/BED file> <genome>   > <output file>`
+
+It is very important that the peak/BED file gets the right format. Please, read "valid input files" section [here](http://homer.ucsd.edu/homer/ngs/annotation.html)
 
 
 **MOTIF FINDING**
@@ -44,7 +46,7 @@ We want to do two things. On the one hand, annotate the genomic regions that our
 
 `perl findMotifsGenome.pl /Users/.../path/to/peaks_HOMER.txt hg38 OutDir/`
 
-OUTPUT:
+OUTPUT
 
 -homerMotifs.motifs<#> : these are the output files from the de novo motif finding, separated by motif length, and represent separate runs of the algorithm.
 
@@ -56,4 +58,4 @@ OUTPUT:
 
 -seq.autonorm.tsv : autonormalization statistics for lower-order oligo normalization.
 
--homerResults.html : formatted output of de novo motif finding.
+-homerResults.html : formatted output of de novo motif finding (sequence LOGOs, pvalue and other stats).
