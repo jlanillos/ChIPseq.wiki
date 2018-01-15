@@ -1,12 +1,12 @@
-Today, I will be exploring and running the chosen sequencer aligners: **Bowtie and STAR**
+Today, I will be exploring and running the chosen sequencer aligners: **Bowtie and BWA**
 
-**STAR (for RNA-Seq, in case we need it)**
+_STAR (for RNA-Seq, in case we need it)_
 
 STAR workflow consists of 2 steps (basic):
 
 1. Generating genome indexes files and annotations (GTF file), from which STAR generate genome indexes that are utilized in the 2nd (mapping) step. 
 
-2. Mapping reads to the genome
+2. Alignments reads to the genome
 Supply the genome files generated in the 1st step, as well as the RNA-seq in FASTA or FASTQ files. 
 Output files: alignments (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal (wiggle) tracks etc. 
 Mapping is controlled by a variety of input parameters (options).
