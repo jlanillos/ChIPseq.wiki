@@ -18,3 +18,7 @@ _"Overamplification of ChIP-DNA by PCR may cause the same original DNA fragment 
 
 Also tried samtools merge with the two input BAM files for MACS in order to run both of them together at once. 
 Also changed the maximum FDR allowed: macs ... -q 0.01 (default is 0.05)
+
+**Some numbers**
+
+MACS2 have found more than 20,000 peaks in both samples. This can make sense since my samples are ER alpha chip seq data; ER alpha is highly expressed in the cell lines we were using and thus, we can expect to find such a big amount of peaks. Having 20,000 peaks do not mean that there is a regulation of 20,000 genomic elements, since some peaks can appear in a large region that belongs to the proximity of one single gene or promoter (for example).
