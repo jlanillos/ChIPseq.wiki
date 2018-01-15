@@ -4,9 +4,11 @@ Downloaded Reference genome GRCh38, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.
 
 My two big choices for indexing of the reference genome and data alignment are:
 
-- BWA (pending)
+- BWA
 
-- Bowtie 2
+- Bowtie 2 (this will be chosen as a common aligner for the group in this project)
+
+**Bowtie2**
 
 Bowtie2 can build indexing files and then alignment:
 
@@ -15,6 +17,10 @@ Bowtie2 can build indexing files and then alignment:
 
 `# Bowtie2 alignment:`
 `bowtie2 -x <.bt2 files location> -U <input FASTA to align> -S <output SAM file>`
+
+Tutorial:
+
+[https://github.com/seqan/slimm/wiki/Example-bowtie2](https://github.com/seqan/slimm/wiki/Example-bowtie2)
 
 
 One summary example from Bowtie2 of the Control sample (control_bowtie2.sam):
@@ -35,6 +41,9 @@ Note: read carefully the input BAM file specifications
 
 `java -jar picard.jar MarkDuplicates I=input.bam O=marked_duplicates.bam M=marked_dup_metrics.txt`
 
+**BWA (ask in class some errors)**
+
+Error: fail to produce .fai and .pac not found
 
 **Accomplished:**
 
@@ -42,3 +51,19 @@ Note: read carefully the input BAM file specifications
 - Control sample: aligned
 - Sample 1 and 2: running alignment
 - Constructing bash scripts to run a whole pipeline
+
+**STAR**
+
+(for RNA-Seq, in case we need it)
+
+STAR workflow consists of 2 steps (basic):
+
+Generating genome indexes files and annotations (GTF file), from which STAR generate genome indexes that are utilized in the 2nd (mapping) step.
+
+Alignments reads to the genome Supply the genome files generated in the 1st step, as well as the RNA-seq in FASTA or FASTQ files. Output files: alignments (SAM/BAM), mapping summary statistics, splice junctions, unmapped reads, signal (wiggle) tracks etc.
+
+Mapping is controlled by a variety of input parameters (options).
+
+
+
+CONCLUSION: Bowtie2 has been working since the beginning with the available data and it is the chosen aligner by the group. Ask for BWA errors. STAR would be used in case we analyzed RNA seq too.
