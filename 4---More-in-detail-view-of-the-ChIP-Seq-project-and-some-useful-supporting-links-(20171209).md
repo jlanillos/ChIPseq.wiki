@@ -1,4 +1,8 @@
-Before going on with the alignment and peak finder, very useful sources related to this specific project:
+Before moving to peak finder, very useful sources related to this specific project:
+
+**Summary of the goal in this project**
+
+It is known that Estrogen Receptor Beta (ERβ) expression is predominant in the colonic epithelium. Some in vivo and epidemiological studies indicate a tumor suppression effect of ERβ on colon cancer, whose binding sites are not very well characterized. We aim to find the peaks from ChIP seq data in both ER alpha and beta. First, ER alpha will help to confirm and validate the experiments since there are more extensive information in literature. Second, we will annotate the peaks for ER beta, find _de novo_ and known motifs and finally, extract some significant GO terms from a functional enrichment analysis.
 
 **Useful acronyms**
 
