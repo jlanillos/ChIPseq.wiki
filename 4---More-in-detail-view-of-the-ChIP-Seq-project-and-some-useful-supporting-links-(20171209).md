@@ -12,6 +12,7 @@ Two forms of the estrogen receptor are encoded by different genes in humans: ESR
 The ERα: endometrium, ovarian stromal cells, hypothalamus, *breast cancer cells* and in epithelium of the efferent ducts (in males)
 ERβ: in kidney, brain, ovarian granulosa cells, bone, heart, lungsprostate, intestinal mucosa, and endothelial cells.
 
+PFAM entries (N-terminal):[http://pfam.xfam.org/family/PF02159](http://pfam.xfam.org/family/PF02159)
 
 **Useful acronyms**
 
