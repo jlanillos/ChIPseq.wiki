@@ -2,10 +2,10 @@ Welcome to the ChIPseq wiki!
 
 The following entries have been created and organized to summarize the project workload. The dates written down in the titles of each entry are estimates to figure out the progression of the work. Each entry contains a summary of useful information/code/tools/tips to overcome the challenges and goals.
 
-Index:
-
+INDEX
 
 Home
+
 1 Hello ChIP seq world! (20171128)
 
 2 Info about the data and ideas about a ChIP seq analysis pipeline (20171203)
