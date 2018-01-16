@@ -23,7 +23,7 @@ Due to lack of time, other peak finders have not been used to compare with the r
 
 In brief about the result in MACS of my samples (ERalpha ChIPseq), MACS2 has found ~20,000 statistically significant peaks for both replicates, which suggests reproducibility of the data. Also, this number of peaks is quite high in comparison to other sample types; however, ERalpha is highly represented in MCF7 cell line and binds to multiple motifs, so the expected number of peaks found under the q_value threshold matches these findings.
 
-** UCSC Genome Browser and SEQminer**
+**UCSC Genome Browser and SEQminer**
 
 UCSC Genome Browser has helped to load and map the peaks found onto an annotated reference genome, so that this visualization tool is very complete and has allowed to show that some peaks are definitely found in strategic genomic loci such as promoter regions, which are annotated and the user can customized to visualize more or less information. (An example was included in the poster)
 
