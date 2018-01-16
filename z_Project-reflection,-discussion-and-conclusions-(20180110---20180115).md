@@ -1,4 +1,4 @@
-This diary describes the use of different tools that can be concatenated in order to analyze ChIP-Seq data.
+_This entry describes, the use of different tools that has been concatenated in order to analyze ChIP-Seq data in this project, some summarized outputs from each of them, possible points to improve on this project relatd to the tools and specific limitations or drawbacks found. In addition, the summarized biological conclusions achieved during this project are included along the different tools._
 
 **FastQC, TrimGalore, MultiQC**: Quality control is as important as any other step, as it helps to make sure that big amounts of data are suitable for the success of any analysis. In this case, sequencing data has been easy to assess with widely used tools such as FastQC and TrimGalore. Also, MultiQC has permitted to visualize all the samples involved in this project together.
 
@@ -27,14 +27,21 @@ However, one thing that has challenged the use of HOMER is the documentation. I 
 
 I have not found any more improvements that could be made to this part of the analysis but optimizing parameters like optimal window sizes or on the other hand, testing other ChIPseq analysis pipelines (cited in [here](https://github.com/jlanillos/ChIPseq/wiki/2---Info-about-the-data-and-ideas-about-a-ChIP-seq-analysis-pipeline-(20171203)) )
 
-Regarding the results, HOMER has found known and well characterized binding motifs for the ERalpha ChIPseq samples, thus, validating the set of experiments. This validation provides a higher level of certainty on the motifs found in the ERbeta ChIPseq samples. In summary, some known binding motifs for ER family have been also found in ERbeta, which makes sense since ERalpha and beta are quite homologous proteins
+Regarding the results, HOMER has found known and well characterized binding motifs for the ERalpha ChIPseq samples, thus, validating the set of experiments. This validation provides a higher level of certainty on the motifs found in the ERbeta ChIPseq samples. 
 
-**Functional Enrichment Analysis**
+In summary, some known binding motifs for ER family have been also found in ERbeta, which makes sense since ERalpha and beta are quite homologous proteins and the expectation is that their binding patterns should be similar. In addition, de novo motifs for ERbeta have been found, and the results are exciting, since some of the binding sites are related to some biological processes altered during cancer (no further details - unpublished data).
 
-About this module of the analysis we have proposed, I must say that this could be the only part ran in GREAT platform (online) and not in a script, because the web interface and results presentation is very good as for trying to implement this in my own computer.
+**GREAT: Functional Enrichment Analysis**
 
-Here, I would like to reflect about the results coming from the Functional Enrichment Analysis, as they are meaningful to check that ER alpha and beta ChIPseq experiments are well conducted and make sense. (Rajitha Indukuri helped us to understand this part much better):
+About this module of the analysis we have proposed, I must say that this could be the only part ran in GREAT platform (online) and not in a script, because the web interface and results presentation is very good as for trying to implement this in my own computer. GREAT receives as input file either a gene list or the peak regions identified, among other options). It searches in functional annotated databases for pathways that are enriched by the genes (or regions) identified in the input file and related those pathways with Gene Ontology (GO) annotated terms within one of the three possible categories.
 
-The GO terms found in the three modalities (biological functions, disease analysis and pathways) made sense with the targets of Estrogen Receptors and apparently, we got quite few of them. In the poster, we chose just a couple of terms from each modality and for the Estrogen Receptor Beta analysis, as it was the one of interest and ER alpha was only to validate.
+Here, I would like to confirm that the results coming from the Functional Enrichment Analysis are meaningful with respect to the findings on the ER alpha and beta ChIPseq experiments. (Rajitha Indukuri helped us to understand this part much better)
 
-(to be continued) (AFTER THE POSTER PRESENTATION!!!)
+The GO terms found in the three modalities (biological functions, disease analysis and pathways) matched with the targets of Estrogen Receptors and apparently, we got quite few of them. In the poster, we chose just a couple of terms from each modality and for the Estrogen Receptor Beta analysis, as it was the one of interest and ER alpha was only to validate. (no further details - unpublished data; for a better explanation, contact javi.lanillos@gmail.com)
+
+
+**Further work**
+
+- RNA sequencing for gene expression analysis to find up/down-regulated genes related to the identified ERbeta binding motifs.
+- Complete this ChIPseq analysis workflow into a fully automatic pipeline.
+- Study deeper into the functional enrichment analysis and find better updated tools or databases.
