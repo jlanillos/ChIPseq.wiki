@@ -1,6 +1,6 @@
-Today, I worked on alignment using **Bowtie2**
+During these days, due to time contrains, I focused on the alignment step, especially interested on **Bowtie2**
 
-Downloaded Reference genome GRCh38, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/)
+Downloaded Reference genome GRCh38, available at: [NCBI](ftp://ftp.ncbi.nlm.nih.gov/genomes/). It will be the common reference that all team members will use.
 
 My two big choices for indexing of the reference genome and data alignment are:
 
@@ -32,6 +32,7 @@ _28226691 reads; of these:_
     _8749379 (31.00%) aligned >1 times_
 _**99.41% overall alignment rate**_
 
+The results look consistent and I will compare with my colleagues to finally decide that this is the aligner for this project.
 
 **BWA (ask in class some errors)**
 
@@ -46,7 +47,7 @@ Error: fail to produce .fai and .pac not found
 
 **STAR**
 
-(for RNA-Seq, in case we need it)
+(for RNA-Seq, in case we need it) --> we finally did not include RNAseq analysis on the project due to time constrains.
 
 STAR workflow consists of 2 steps (basic):
 
