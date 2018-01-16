@@ -1,10 +1,14 @@
 _This entry describes, the use of different tools that has been concatenated in order to analyze ChIP-Seq data in this project, some summarized outputs from each of them, possible points to improve on this project relatd to the tools and specific limitations or drawbacks found. In addition, the summarized biological conclusions achieved during this project are included along the different tools._
 
-**FastQC, TrimGalore, MultiQC**: Quality control is as important as any other step, as it helps to make sure that big amounts of data are suitable for the success of any analysis. In this case, sequencing data has been easy to assess with widely used tools such as FastQC and TrimGalore. Also, MultiQC has permitted to visualize all the samples involved in this project together.
+**FastQC, TrimGalore, MultiQC**
+
+Quality control is as important as any other step, as it helps to make sure that big amounts of data are suitable for the success of any analysis. In this case, sequencing data has been easy to assess with widely used tools such as FastQC and TrimGalore. Also, MultiQC has permitted to visualize all the samples involved in this project together.
 
 One point that has not been done is **downsampling** of all the fastq files to the same number of million reads, because this type of normalization is necessary when comparing performance between different experiments; however, our goal was to find high quality peaks and make further studies on them, thus, we did not care about using the same number of million reads in all the samples as we do not desire to reduce the amount of data at any rate (of course, duplicates are removed, but the library complexity is the same after duplicates removal).
 
-**BOWTIE2**: is a suitable alignment software that was very easily implemented and the computational time is not extremely long. It also provides some statistics about the alignment, which must be read in order to guarantee a successful continuation towards further steps. My future interest would be to implement BWAmem instead, since it has also demonstrated that is very robust for Illumina sequencing data. 
+**BOWTIE2**
+
+This aligner has been a suitable software, very easily implemented and the computational time is not extremely long. It also provides some statistics about the alignment, which must be read in order to guarantee a successful continuation towards further steps. My future interest would be to implement BWAmem instead, since it has also demonstrated that is very robust for Illumina sequencing data. 
 
 
 While we were working on this project, a new release of the human genome reference (GRCh38.p12), so keeping track of the updates is very important. There would be minor changes and we have already chosen the previous (which was the newest at that time) version.
@@ -18,6 +22,12 @@ If the ChIPseq experiment was well performed, MACS2 parameters can be adjusted t
 Due to lack of time, other peak finders have not been used to compare with the results from MACS2 in this project. However, QuEST and HOMER would be good choices. 
 
 In brief about the result in MACS of my samples (ERalpha ChIPseq), MACS2 has found ~20,000 statistically significant peaks for both replicates, which suggests reproducibility of the data. Also, this number of peaks is quite high in comparison to other sample types; however, ERalpha is highly represented in MCF7 cell line and binds to multiple motifs, so the expected number of peaks found under the q_value threshold matches these findings.
+
+** UCSC Genome Browser and SEQminer**
+
+UCSC Genome Browser has helped to load and map the peaks found onto an annotated reference genome, so that this visualization tool is very complete and has allowed to show that some peaks are definitely found in strategic genomic loci such as promoter regions, which are annotated and the user can customized to visualize more or less information. (An example was included in the poster)
+
+SEQminer has been used to build the heat maps representing all the peaks found in the promoter regions, which, in contrast to the control samples, they are very well defined. (included in the poster)
 
 **HOMER**
 
